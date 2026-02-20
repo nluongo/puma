@@ -24,7 +24,7 @@ to produce the c-tagging plots, or `Hbb`/`Hcc` for Xbb tagging.
 ## Probability distributions
 You can get the output probability distributions just run
 ```py
---8<-- "examples/high_level_plots.py:47:48"
+--8<-- "examples/high_level_plots.py:49:50"
 ```
 
 
